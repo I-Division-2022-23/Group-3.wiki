@@ -12,6 +12,15 @@
 |8|what other features are expected?|It should hydrolic plate and also a 1-2m long pedicle|||yes|
 |9|cost of the machine?|Around3000to4000|||yes|
 |10|Maximum hours for the machine to do work?|At least10hours a day||||yes|
+|11|pole stability| Adjustable|yes||||
+|12|Requirment of the machine| with in 2 month span|yes||| 
+
+
+
+
+
+
+
 
  
 
