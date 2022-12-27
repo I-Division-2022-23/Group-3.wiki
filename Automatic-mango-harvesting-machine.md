@@ -14,4 +14,5 @@
 |10|Maximum hours for the machine to do work?|At least 10hours a day||||Yes|
 |11|Pole stability| Adjustable|Yes||||
 |12|Requirment of the machine|With in 2 month span|Yes|||
-|13|
+|13|What are the designer perspective?|Sensing,capturing,cutting,storing,bring down the fruit with no harm to it||Yes||
+|14|Is the machine userfriendly|yes,it is user friendly and can be used by any adult|Yes|||
