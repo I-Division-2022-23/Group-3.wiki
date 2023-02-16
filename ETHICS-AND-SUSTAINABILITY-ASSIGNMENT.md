@@ -1,1 +1,2 @@
+|-||------------|||----------||--------||--------||--------||-------||
 ||consumables||L(m)||W(m)||T/D(m)||Weight(kg)||volume(m^3)||Quantity||Total volume(m^3)||unit embodied energy||total embodied energy||
