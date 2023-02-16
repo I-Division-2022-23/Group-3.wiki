@@ -1,7 +1,7 @@
  Ethics assignment
 ![Q1](https://user-images.githubusercontent.com/120098618/219398701-281fe944-565f-4b76-929f-0a99b32e8499.jpg)
-  
 
+  
 
 **Calculations of Embodied Energy**
 ||Consumables | Length(m)| Width(m)|Thickness(m)|Volume(m^3)|Weight(kg)|Qty| Total Volume(m^3)| Total Weight(kg)|Mj/kg| MJ|
